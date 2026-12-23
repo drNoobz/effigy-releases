@@ -2,7 +2,7 @@
 
 Picture in, textured 3D model out, on your own graphics card. No cloud, no account, no credits.
 
-**[Download Effigy-Setup.exe](https://github.com/drNoobz/effigy-releases/raw/main/Effigy-Setup.exe)** (52 MB; it then downloads about 15 GB)
+**The download is paused for a moment:** Windows Defender blocks the first setup file on some computers. A new one is being prepared.
 
 - Makes a textured model from one picture, or from front, side and back views
 - Saves FBX, GLB, OBJ and textures

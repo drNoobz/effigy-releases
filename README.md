@@ -14,7 +14,7 @@ Picture in, textured 3D model out, on your own graphics card. No cloud, no accou
 
 - Windows 10 or 11
 - An NVIDIA card, RTX 20 series or newer, 8 GB or more recommended, with driver 580 or newer
-- 16 GB of memory, about 25 GB of free space
+- 16 GB of memory, about 26 GB of free space
 
 CUDA does not have to be installed. So far Effigy has been tried on few PCs, most of all on an RTX 3060 (12 GB).
 
